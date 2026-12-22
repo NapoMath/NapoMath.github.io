@@ -1,13 +1,13 @@
 ---
 layout: default
-lang: es
-title: "Inicio"
-permalink: /es/
+lang: pt
+title: "Início"
+permalink: /
 ---
-# Matemáticas con calma y con dibujos
+# Matemática com calma e com desenhos
 
-Soy Napoleón Caro Tuesta. Aquí escribo sobre matemáticas y reúno artículos, apuntes y videos.
+Sou Napoleón Caro Tuesta. Aqui escrevo sobre matemática e reúno artigos, notas de aula e vídeos.
 
-## Artículos recientes
+## Artigos recentes
 
-{% include lista.html lang="es" max=5 %}
+{% include lista.html lang="pt" max=5 %}

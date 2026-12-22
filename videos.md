@@ -1,7 +1,7 @@
 ---
 layout: page
-lang: es
-title: "Videos"
-permalink: /es/videos/
+lang: pt
+title: "Vídeos"
+permalink: /videos/
 ---
-Videos cortos de matemáticas, animados con Manim, en el perfil [@NapoMath]({{ site.tiktok }}).
+Vídeos curtos de matemática, animados em Manim, no perfil [@NapoMath]({{ site.tiktok }}).
