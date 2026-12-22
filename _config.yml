@@ -1,0 +1,11 @@
+title: "Napoleón Caro Tuesta"
+description: "Matemática: artigos, notas e vídeos"
+author: "Napoleón Caro Tuesta"
+tiktok: "https://www.tiktok.com/@napomath"
+youtube: "https://www.youtube.com/@napomath"
+orcid: "https://orcid.org/0000-0001-5610-7091"
+url: ""        # ex.: https://seuusuario.github.io
+baseurl: ""    # use "/nome-do-repositorio" se o repositório não for seuusuario.github.io
+markdown: kramdown
+permalink: /blog/:year/:month/:day/:title/
+exclude: [LEIA-ME.md]
