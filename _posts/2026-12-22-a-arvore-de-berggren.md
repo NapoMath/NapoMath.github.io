@@ -71,7 +71,7 @@ Como as trocas de sinal também preservam a forma, $$A$$, $$B$$ e $$C$$ levam so
 
 Agora $$a'=2c-a-2b$$ e $$b'=2c-2a-b$$. Elevando ao quadrado, $$a'>0$$ equivale a $$3a>4b$$, e $$b'>0$$ equivale a $$3b>4a$$. As duas desigualdades são incompatíveis. A igualdade $$a'=0$$ exigiria $$3a=4b$$, ou seja $$(a,b)=(4,3)$$, com $$a$$ par. A igualdade $$b'=0$$ só ocorre em $$(3,4,5)$$. ∎
 
-*Demonstração do Teorema 2.* Procedemos por indução em $$c$$. Seja $$v\neq(3,4,5)$$ e ponha $$p=(|a'|,|b'|,c')$$. Pelo Lema 3, $$p$$ tem coordenadas positivas e hipotenusa menor. Ela é primitiva, com cateto ímpar primeiro, pelas mesmas razões do Lema 2. Seja $$D=\mathrm{diag}(\operatorname{sinal} a',\operatorname{sinal} b',1)$$. Então $$Hv=Dp$$, logo $$v=HDp$$. O Lema 3 deixa apenas três possibilidades para $$D$$:
+*Demonstração do Teorema 2.* Procedemos por indução em $$c$$. Seja $$v\neq(3,4,5)$$ e ponha $$p=(\lvert a'\rvert,\lvert b'\rvert,c')$$. Pelo Lema 3, $$p$$ tem coordenadas positivas e hipotenusa menor. Ela é primitiva, com cateto ímpar primeiro, pelas mesmas razões do Lema 2. Seja $$D=\mathrm{diag}(\operatorname{sinal} a',\operatorname{sinal} b',1)$$. Então $$Hv=Dp$$, logo $$v=HDp$$. O Lema 3 deixa apenas três possibilidades para $$D$$:
 
 | Sinal de $$a'$$ | Sinal de $$b'$$ | Conclusão | Região de $$v$$ |
 |:--:|:--:|:--:|:--:|
