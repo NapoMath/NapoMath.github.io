@@ -1,7 +1,7 @@
 ---
 layout: post
 lang: pt
-title: "Superfícies de Riemann: ilustrações e exemplos"
+title: "Superfícies de Riemann"
 ---
 Uma **superfície de Riemann** é uma variedade complexa de dimensão 1. A definição é curta, mas essa classe de objetos reúne a análise complexa, a topologia de superfícies e a geometria algébrica, e quase todo exemplo interessante da área é uma superfície de Riemann. Este texto apresenta a ideia original, os exemplos principais, ilustrados, e os teoremas centrais.
 
@@ -91,3 +91,9 @@ Uma superfície de Riemann compacta é o mesmo que uma curva projetiva lisa sobr
 - O. Forster, *Lectures on Riemann Surfaces*, Springer, GTM 81.
 - R. Miranda, *Algebraic Curves and Riemann Surfaces*, American Mathematical Society, GSM 5.
 - H. M. Farkas e I. Kra, *Riemann Surfaces*, Springer, GTM 71.
+
+
+
+
+
+
