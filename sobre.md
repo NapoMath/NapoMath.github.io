@@ -1,9 +1,9 @@
 ---
 layout: page
-lang: pt
-title: "Sobre"
-permalink: /sobre/
+lang: es
+title: "Sobre mí"
+permalink: /es/sobre/
 ---
-*Escreva aqui sua apresentação: formação, instituição, interesses e contato.*
+*Escriba aquí su presentación: formación, institución, intereses y contacto.*
 
 ORCID: [0000-0001-5610-7091]({{ site.orcid }})

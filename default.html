@@ -1,0 +1,24 @@
+<!doctype html>
+{% assign lang = page.lang | default: "pt" %}{% assign t = site.data.i18n[lang] %}
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  <script>window.MathJax = { tex: { inlineMath: [['\\(','\\)'], ['$','$']] } };</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+  <header>
+    <a class="marca" href="{{ t.menu[0].url | relative_url }}">{{ site.title }}</a>
+    <nav>
+      {% for item in t.menu %}<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.nome }}</a>{% endfor %}
+      {% if lang == "pt" %}<a class="idioma" href="{{ '/es/' | relative_url }}">{{ t.outro }}</a>{% else %}<a class="idioma" href="{{ '/' | relative_url }}">{{ t.outro }}</a>{% endif %}
+    </nav>
+  </header>
+  <main>{{ content }}</main>
+  <footer>© {{ site.time | date: "%Y" }} {{ site.author }} · <a href="{{ site.tiktok }}">TikTok</a> · <a href="{{ site.youtube }}">YouTube</a> · <a href="{{ site.orcid }}">ORCID</a></footer>
+</body>
+</html>

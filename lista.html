@@ -1,0 +1,6 @@
+<ul class="artigos">
+{% assign posts = site.posts | where: "lang", include.lang %}
+{% for p in posts limit: include.max %}
+  <li><time>{{ p.date | date: "%d/%m/%Y" }}</time><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
+{% endfor %}
+</ul>

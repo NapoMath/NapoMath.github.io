@@ -1,7 +1,7 @@
 ---
 layout: page
-lang: pt
+lang: es
 title: "Blog"
-permalink: /blog/
+permalink: /es/blog/
 ---
-{% include lista.html lang="pt" %}
+{% include lista.html lang="es" %}

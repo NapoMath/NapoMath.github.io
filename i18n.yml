@@ -1,0 +1,18 @@
+pt:
+  outro: "Español"
+  menu:
+    - { nome: "Início", url: "/" }
+    - { nome: "Blog", url: "/blog/" }
+    - { nome: "Sobre", url: "/sobre/" }
+    - { nome: "Pesquisa", url: "/pesquisa/" }
+    - { nome: "Notas e livros", url: "/notas/" }
+    - { nome: "Vídeos", url: "/videos/" }
+es:
+  outro: "Português"
+  menu:
+    - { nome: "Inicio", url: "/es/" }
+    - { nome: "Blog", url: "/es/blog/" }
+    - { nome: "Sobre mí", url: "/es/sobre/" }
+    - { nome: "Investigación", url: "/es/investigacion/" }
+    - { nome: "Apuntes y libros", url: "/es/apuntes/" }
+    - { nome: "Videos", url: "/es/videos/" }
