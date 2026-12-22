@@ -1,7 +1,7 @@
 ---
 layout: post
 lang: pt
-title: "Os números p-ádicos"
+title: "Os números p-ádicos: origens, propriedades, aplicações e o caminho até os perfeitoides"
 ---
 Os números $$p$$-ádicos surgiram há mais de um século como uma ferramenta para estudar congruências e hoje estão no centro da teoria dos números, da geometria aritmética e, desde 2011, da teoria dos espaços perfeitoides. Este texto percorre essa história em quatro etapas: de onde vêm os números $$p$$-ádicos, quais são as suas propriedades básicas, onde eles são usados e como a sua teoria conduz naturalmente aos perfeitoides.
 
@@ -46,6 +46,30 @@ logo $$a_{n+1}=a_n+t$$ cumpre $$f(a_{n+1})\equiv0\pmod{p^{2n+2}}$$. A sequência
 Esse é o método de Newton, que no mundo $$p$$-ádico sempre converge, e rápido. Dele decorrem fatos como os seguintes. O corpo $$\mathbb Q_p$$ contém as raízes $$(p-1)$$-ésimas da unidade, chamadas de representantes de Teichmüller. Se $$p$$ é ímpar, uma unidade $$u\in\mathbb Z_p^\times$$ é um quadrado se e somente se a sua redução módulo $$p$$ é um quadrado, e o grupo $$\mathbb Q_p^\times/(\mathbb Q_p^\times)^2$$ tem ordem 4. Além disso, $$\mathbb Z_p^\times\cong\mu_{p-1}\times(1+p\mathbb Z_p)$$, e para $$p$$ ímpar o logaritmo $$p$$-ádico fornece um isomorfismo $$1+p\mathbb Z_p\cong p\mathbb Z_p$$.
 
 **O fecho algébrico.** O corpo $$\mathbb Q_p$$ não é algebricamente fechado, e o seu fecho algébrico $$\overline{\mathbb Q}_p$$ **não é completo**. Ao completá-lo, obtém-se um corpo $$\mathbb C_p$$, que, por um teorema de Krasner, é algebricamente fechado. O corpo $$\mathbb C_p$$ é o análogo $$p$$-ádico de $$\mathbb C$$, e é o ambiente natural da geometria analítica $$p$$-ádica.
+
+## Modelos geométricos
+
+Os números $$p$$-ádicos são difíceis de visualizar na reta, mas ficam transparentes em outros modelos. Em todos eles a ideia é a mesma: um elemento de $$\mathbb Z_p$$ é uma sequência de dígitos $$a_0,a_1,a_2,\dots\in\{0,\dots,p-1\}$$, e dois elementos estão próximos quando coincidem em muitos dígitos iniciais.
+
+**A árvore de $$\mathbb Z_p$$.** Cada nível $$k$$ da árvore corresponde aos restos módulo $$p^k$$, e a aresta de um resto $$r$$ módulo $$p^k$$ para um resto $$r'$$ módulo $$p^{k+1}$$ existe quando $$r'\equiv r$$ módulo $$p^k$$. Um ponto de $$\mathbb Z_p$$ é um caminho infinito a partir da raiz. Inteiros comuns são caminhos que terminam em zeros, e $$-1/2$$ em $$\mathbb Z_3$$ é o caminho que sobe sempre pelo ramo $$1$$, pois $$-1/2=1+3+3^2+\cdots$$. A distância $$\lvert x-y\rvert_p$$ é $$p^{-k}$$, em que $$k$$ é o nível em que os dois caminhos se separam.
+
+<figure style="margin:1.5rem 0;text-align:center"><img src="{{ '/assets/padicos/figA.svg' | relative_url }}" alt="Árvore dos inteiros 3-ádicos" style="max-width:100%;height:auto"></figure>
+
+**Bolas encaixadas.** As bolas de $$\mathbb Z_p$$ são exatamente os subconjuntos da forma $$r+p^k\mathbb Z_p$$, ou seja, os ramos da árvore. A figura mostra $$\mathbb Z_3$$ e as classes módulo 9. Aqui a geometria é bem diferente da usual: toda bola é aberta e fechada ao mesmo tempo, todo ponto de uma bola é centro dela, e duas bolas ou são disjuntas ou uma contém a outra. Em consequência, todo triângulo é isósceles, com os dois lados maiores iguais.
+
+<figure style="margin:1.5rem 0;text-align:center"><img src="{{ '/assets/padicos/figB.svg' | relative_url }}" alt="Bolas encaixadas em Z_3" style="max-width:100%;height:auto"></figure>
+
+**O conjunto de Cantor.** Sem mudar a topologia, $$\mathbb Z_2$$ pode ser desenhado na reta real pela aplicação $$\varphi(a_0+2a_1+4a_2+\cdots)=\sum_i 2a_i/3^{i+1}$$, que leva $$\mathbb Z_2$$ homeomorficamente sobre o conjunto de Cantor. Cada divisão em duas metades corresponde a um dígito, e cada resto módulo $$2^k$$ vira um dos $$2^k$$ intervalos do passo $$k$$ da construção. Para um primo $$p$$ qualquer, $$\mathbb Z_p$$ também é homeomorfo ao conjunto de Cantor, o que o torna compacto, totalmente desconexo e sem pontos isolados.
+
+<figure style="margin:1.5rem 0;text-align:center"><img src="{{ '/assets/padicos/figC.svg' | relative_url }}" alt="Z_2 como conjunto de Cantor" style="max-width:100%;height:auto"></figure>
+
+**A árvore de Bruhat–Tits.** Para enxergar todo $$\mathbb Q_p$$ e o grupo $$\mathrm{PGL}_2(\mathbb Q_p)$$, usa-se uma árvore em que cada vértice tem $$p+1$$ vizinhos. Os vértices são as classes de $$\mathbb Z_p$$-reticulados em $$\mathbb Q_p^2$$, a menos de homotetia, e o grupo age nela por automorfismos. O conjunto das extremidades infinitas é a reta projetiva $$\mathbb P^1(\mathbb Q_p)$$. A figura mostra o caso $$p=2$$, em que cada vértice tem três vizinhos. É o análogo $$p$$-ádico do semiplano de Poincaré, e muitas construções das formas modulares têm uma versão sobre essa árvore.
+
+<figure style="margin:1.5rem 0;text-align:center"><img src="{{ '/assets/padicos/figD.svg' | relative_url }}" alt="Árvore de Bruhat–Tits para p = 2" style="max-width:100%;height:auto"></figure>
+
+**O lema de Hensel em ação.** Uma raiz em $$\mathbb Z_p$$ de uma equação polinomial é um caminho na árvore que passa, em cada nível, por uma solução módulo $$p^k$$. O lema de Hensel diz que, quando a raiz módulo $$p$$ é simples, esse caminho existe e é único. Para $$x^2=2$$ em $$\mathbb Z_7$$, as soluções módulo 7 são $$3$$ e $$4$$, e cada uma se levanta a uma única solução módulo $$7^k$$, para todo $$k$$. Assim, $$\sqrt2\in\mathbb Z_7$$ tem duas determinações, e a árvore das soluções, ao contrário da árvore inteira, é só uma união de dois caminhos.
+
+<figure style="margin:1.5rem 0;text-align:center"><img src="{{ '/assets/padicos/figE.svg' | relative_url }}" alt="Levantamento de Hensel de x^2 = 2 em Z_7" style="max-width:100%;height:auto"></figure>
 
 ## Aplicações
 
@@ -92,3 +116,5 @@ Assim, a ideia de Hensel de expandir números inteiros em potências de $$p$$, q
 - F. Q. Gouvêa, *p-adic Numbers: An Introduction*, Springer.
 - N. Koblitz, *p-adic Numbers, p-adic Analysis, and Zeta-Functions*, Springer.
 - A. M. Robert, *A Course in p-adic Analysis*, Springer, GTM 198.
+
+ 
