@@ -17,7 +17,7 @@ Minha pesquisa é em álgebra comutativa, com ênfase em cohomologia local, mód
 
 ## Preprints
 
-- **The Ω-adic topology, linearly compact modules and Matlis–Macdonald duality.** Com A. L. Nascimento-Filho. [arXiv:2612.24722](https://arxiv.org/abs/2612.24722) (dezembro de 2026).
+- **The Ω-adic topology, linearly compact modules and Matlis–Macdonald duality.**  [arXiv:2612.24722](https://arxiv.org/abs/2612.24722) (dezembro de 2026).
 
 ## Em preparação
 
