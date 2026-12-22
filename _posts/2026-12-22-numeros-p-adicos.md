@@ -1,7 +1,7 @@
 ---
 layout: post
 lang: pt
-title: "Os números p-ádicos: origens, propriedades, aplicações e o caminho até os perfeitoides"
+title: "Os números p-ádicos"
 ---
 Os números $$p$$-ádicos surgiram há mais de um século como uma ferramenta para estudar congruências e hoje estão no centro da teoria dos números, da geometria aritmética e, desde 2011, da teoria dos espaços perfeitoides. Este texto percorre essa história em quatro etapas: de onde vêm os números $$p$$-ádicos, quais são as suas propriedades básicas, onde eles são usados e como a sua teoria conduz naturalmente aos perfeitoides.
 
