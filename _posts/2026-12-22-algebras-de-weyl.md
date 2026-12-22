@@ -1,7 +1,7 @@
 ---
 layout: post
 lang: pt
-title: "As álgebras de Weyl: história, propriedades e aplicações"
+title: "As álgebras de Weyl"
 ---
 A álgebra de Weyl é o anel dos operadores diferenciais com coeficientes polinomiais. Ela nasceu na mecânica quântica, como a álgebra gerada pelas relações de comutação de Heisenberg, e hoje está no centro da teoria dos $$\mathcal D$$-módulos, da álgebra não comutativa e de parte da álgebra computacional. Este texto reúne o contexto histórico, as propriedades básicas, com algumas demonstrações, e as principais aplicações.
 
