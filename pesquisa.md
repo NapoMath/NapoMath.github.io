@@ -22,6 +22,4 @@ Minha pesquisa é em álgebra comutativa, com ênfase em cohomologia local, mód
 ## Em preparação
 
 - **Multiple intersection multiplicities over regular local rings.**
-- **Hölder Regularity and Algebraic Structures on Ultrametric Spaces.**
-- **Milnor classes of constructible functions.** Com Mauri Pereira da Silva (UFPB).
 - **Cohomologia local generalizada com suporte em Max(A) e módulos reflexivos.**
