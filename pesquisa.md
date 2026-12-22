@@ -10,7 +10,7 @@ Minha pesquisa é em álgebra comutativa, com ênfase em cohomologia local, mód
 
 ## Publicados
 
-- **D-módulos quase-holônomos e cohomologia local.** *Journal of Pure and Applied Algebra* (2017).
+- **Finiteness properties of local cohomology modules over differentiable admissible algebras.** Com L. Alba-Sarria e R. Callejas-Bedregal. *Journal of Pure and Applied Algebra* (2017), no. 9, 2236–2249. DOI: 10.1016/j.jpaa.2016.12.006
 - **Module Structure of Certain Rings of Differential Operators.** Com D. Levcovitz. *Algebras and Representation Theory* 23 (2020), no. 4, 1637–1657. [DOI: 10.1007/s10468-019-09905-4](https://doi.org/10.1007/s10468-019-09905-4)
 - **The Eudoxus real numbers: A direct construction from the integers.** Com Victor Leon (UNILA). *Selecciones Matemáticas* 13 (2026), no. 2, 226–258. [DOI: 10.17268/sel.mat.2026.02.06](https://doi.org/10.17268/sel.mat.2026.02.06)
 - **Un dominio de integridad que posee elementos no nulos con infinitos divisores primos.** PESQUIMAT (2022).
