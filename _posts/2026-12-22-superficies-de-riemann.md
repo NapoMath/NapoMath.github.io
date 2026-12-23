@@ -13,7 +13,7 @@ Em sua tese de 1851, Riemann propôs uma maneira de lidar com funções multival
 
 Uma **superfície de Riemann** é um espaço topológico conexo e de Hausdorff $$X$$ com um atlas de cartas $$\varphi_i\colon U_i\to\mathbb C$$ que são homeomorfismos sobre abertos de $$\mathbb C$$, de modo que as mudanças de carta $$\varphi_j\circ\varphi_i^{-1}$$ são holomorfas. A segunda enumerabilidade é automática, pelo teorema de Radó (1925). Duas consequências imediatas: $$X$$ é uma superfície orientável, pois as mudanças de carta holomorfas preservam a orientação, e faz sentido falar de funções holomorfas e meromorfas $$X\to\mathbb C$$ e de aplicações holomorfas entre superfícies.
 
-<figure style="margin:1.5rem 0;text-align:center"><img src="{{ '/assets/riemann/figG.svg' | relative_url }}" alt="Atlas de uma superfície de Riemann: duas cartas e a mudança de carta" style="max-width:100%;height:auto"><figcaption style="font-size:.9rem;color:#6b7080">Duas cartas $$\varphi_i$$ e $$\varphi_j$$ de $$X$$. Na interseção dos domínios, a mudança de carta $$\varphi_j\circ\varphi_i^{-1}$$ é uma aplicação holomorfa entre abertos de $$\mathbb C$$.</figcaption></figure>
+<figure style="margin:1.5rem 0;text-align:center"><img src="{{ '/assets/riemann/figG.svg' | relative_url }}" alt="Atlas de uma superfície de Riemann: duas cartas e a mudança de carta" style="max-width:100%;height:auto"><figcaption style="font-size:.9rem;color:#6b7080">Duas cartas \(\varphi_i\) e \(\varphi_j\) de \(X\). Na interseção dos domínios, a mudança de carta \(\varphi_j\circ\varphi_i^{-1}\) é uma aplicação holomorfa entre abertos de \(\mathbb C\).</figcaption></figure>
 
 **Forma local.** Se $$f\colon X\to Y$$ é uma aplicação holomorfa não constante e $$p\in X$$, existem cartas em torno de $$p$$ e de $$f(p)$$ nas quais $$f(z)=z^{e}$$ para um único inteiro $$e=e_p\ge1$$, o *índice de ramificação* de $$f$$ em $$p$$. Os pontos com $$e_p>1$$ são os *pontos de ramificação*. Daí segue que $$f$$ é aberta, e, se $$X$$ é compacta, $$f$$ é sobrejetiva e a soma $$\sum_{p\in f^{-1}(q)}e_p=d$$ não depende de $$q\in Y$$. O número $$d$$ é o *grau* de $$f$$. Em particular, **toda função holomorfa em uma superfície compacta é constante**, pelo princípio do módulo máximo, e é por isso que as funções meromorfas são o objeto de estudo.
 
@@ -83,7 +83,7 @@ que corresponde às geometrias esférica, euclidiana e hiperbólica, de curvatur
 
 Uma superfície de Riemann compacta é o mesmo que uma curva projetiva lisa sobre $$\mathbb C$$. O funtor $$X\mapsto\mathbb C(X)$$, que associa a $$X$$ o corpo das suas funções meromorfas, é uma equivalência contravariante entre a categoria das superfícies de Riemann compactas, com as aplicações holomorfas não constantes como morfismos, e a dos corpos de funções de uma variável sobre $$\mathbb C$$ (extensões finitas de $$\mathbb C(t)$$), com os $$\mathbb C$$-homomorfismos de corpos. Uma aplicação $$f\colon X\to Y$$ de grau $$d$$ corresponde à inclusão $$f^*\colon\mathbb C(Y)\to\mathbb C(X)$$, que faz de $$\mathbb C(X)$$ uma extensão de grau $$d$$ de $$\mathbb C(Y)$$.
 
-<figure style="margin:1.5rem 0;text-align:center"><img src="{{ '/assets/riemann/figH.svg' | relative_url }}" alt="O funtor entre superfícies de Riemann compactas e corpos de funções, e o seu inverso" style="max-width:100%;height:auto"><figcaption style="font-size:.9rem;color:#6b7080">O funtor $$X\mapsto\mathbb C(X)$$, o seu inverso $$K\mapsto X_K$$ e alguns exemplos correspondentes.</figcaption></figure>
+<figure style="margin:1.5rem 0;text-align:center"><img src="{{ '/assets/riemann/figH.svg' | relative_url }}" alt="O funtor entre superfícies de Riemann compactas e corpos de funções, e o seu inverso" style="max-width:100%;height:auto"><figcaption style="font-size:.9rem;color:#6b7080">O funtor \(X\mapsto\mathbb C(X)\), o seu inverso \(K\mapsto X_K\) e alguns exemplos correspondentes.</figcaption></figure>
 
 O funtor inverso associa a um corpo $$K$$ o conjunto $$X_K$$ dos seus lugares, isto é, das valorações discretas de $$K$$ que são triviais em $$\mathbb C$$. Cada lugar $$P$$ tem corpo residual $$\mathbb C$$, e por isso toda função $$f\in K$$ tem um valor $$f(P)\in\mathbb C\cup\{\infty\}$$. Um parâmetro local em $$P$$, isto é, um elemento de valoração 1, fornece a carta, e as funções de $$K$$ tornam-se as funções meromorfas de $$X_K$$. Nos exemplos, $$\mathbb P^1$$ corresponde a $$\mathbb C(z)$$, o toro $$\mathbb C/\Lambda$$ ao corpo gerado por $$\wp$$ e $$\wp'$$ e a curva hiperelíptica $$y^2=f(x)$$ ao corpo $$\mathbb C(x)[y]/(y^2-f)$$.
 
@@ -99,6 +99,8 @@ Essa equivalência é a primeira versão do dicionário entre análise, geometri
 - O. Forster, *Lectures on Riemann Surfaces*, Springer, GTM 81.
 - R. Miranda, *Algebraic Curves and Riemann Surfaces*, American Mathematical Society, GSM 5.
 - H. M. Farkas e I. Kra, *Riemann Surfaces*, Springer, GTM 71.
+
+
 
 
 
