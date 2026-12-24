@@ -19,8 +19,9 @@ Minha pesquisa é em álgebra comutativa, com ênfase em cohomologia local, mód
 
 - **On a theorem of Stafford.** Com D. Levcovitz. [arXiv:1005.4427](https://arxiv.org/abs/1005.4427) (2010).
 - **The Ω-adic topology, linearly compact modules and Matlis–Macdonald duality.** [arXiv:2612.24722](https://arxiv.org/abs/2612.24722) (dezembro de 2026).
+- **Multiple intersection multiplicities over regular local rings.** [arXiv:2612.38280](https://arxiv.org/abs/2612.38280) (dezembro de 2026).
 
 ## Em preparação
 
-- **Multiple intersection multiplicities over regular local rings.**
+- **Multiple local cohomology and homology.**
 - **Cohomologia local generalizada com suporte em Max(A) e módulos reflexivos.**
